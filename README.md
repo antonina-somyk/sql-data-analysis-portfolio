@@ -1,3 +1,5 @@
+🇬🇧 [English version](README.en.md)
+
 # SQL Data Analysis Portfolio
 
 Добірка SQL-запитів, які я написала під час курсу з аналізу даних.
